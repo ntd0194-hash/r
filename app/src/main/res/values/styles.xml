@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Giao diện app luôn tối (hộp thoại cũng tối) -->
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">#FF1E1E1E</item>
+        <item name="android:navigationBarColor">#FF1E1E1E</item>
+    </style>
+
+    <!-- Trình phát video: toàn màn hình, nền đen -->
+    <style name="PlayerTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>
